@@ -179,5 +179,12 @@
     "brand": "me",
     "card": "https://raw.githubusercontent.com/imedmanagement/me-social-assets/main/cards/2026-12-08-me-tricyclic-rtw.jpg",
     "story": "https://raw.githubusercontent.com/imedmanagement/me-social-assets/main/stories/2026-12-08-me-tricyclic-rtw.jpg"
+  },
+  {
+    "id": "2026-12-09-me-migraine-mood",
+    "date": "2026-12-09",
+    "brand": "me",
+    "card": "https://raw.githubusercontent.com/imedmanagement/me-social-assets/main/cards/2026-12-09-me-migraine-mood.jpg",
+    "story": "https://raw.githubusercontent.com/imedmanagement/me-social-assets/main/stories/2026-12-09-me-migraine-mood.jpg"
   }
 ]
