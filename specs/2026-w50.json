@@ -36,6 +36,24 @@
     "line": "Read the full guide on our website",
     "line2": "medicationevidence.com/insights"
    }
+  },
+  {
+   "id": "2026-12-09-me-migraine-mood",
+   "date": "2026-12-09",
+   "brand": "me",
+   "card": {
+    "photo": "pexels:8560488",
+    "fx": 0.5,
+    "fy": 0.5,
+    "eyebrow": "Hidden harms",
+    "headline": "Migraine prevention, mood and *social recovery.*",
+    "sub": "Benefit and harm can coexist. The chronology should test both."
+   },
+   "story": {
+    "eyebrow": "New evidence guide",
+    "line": "Read the full guide on our website",
+    "line2": "medicationevidence.com/insights"
+   }
   }
  ]
 }
